@@ -20,6 +20,9 @@ Here you can see information about characters, game instructions, and developmen
 ### 玩法
 - [[游戏玩法]] —— 操作、模式、道具、障碍与通关技巧
 
+### 开发
+- [[开发方案]] —— dev_plan：八幕完整剧情规划、Boss 设计方向与排期状态
+
 ### 角色
 - [[朱厚照与朱寿]] —— 玩家角色：皇帝与大将军的两副面孔
 - [[张钦]] —— 巡关御史：负敕印仗剑坐关门下的追击 Boss
