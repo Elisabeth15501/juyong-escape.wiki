@@ -22,6 +22,7 @@ Here you can see information about characters, game instructions, and developmen
 
 ### 开发
 - [[开发方案]] —— dev_plan：八幕完整剧情规划、Boss 设计方向与排期状态
+- [[八关与Boss扩展方案]] —— v1.0–v1.4 实施细则：史册节录栏、千斤闸、高台、双 Boss、难度三档
 
 ### 角色
 - [[朱厚照与朱寿]] —— 玩家角色：皇帝与大将军的两副面孔
