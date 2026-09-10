@@ -1,0 +1,14 @@
+**《朱厚照出居庸关·逃》**
+
+**玩法**
+- [[游戏玩法]]
+
+**角色**
+- [[朱厚照与朱寿]]
+- [[张钦]]
+- [[谷大用]]
+- [[梁储]] 🚧
+- [[蒋冕]] 🚧
+
+---
+[在线试玩](https://elisabeth15501.github.io/juyong-escape/) · [仓库首页](https://github.com/Elisabeth15501/juyong-escape)
