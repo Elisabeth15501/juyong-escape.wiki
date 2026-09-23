@@ -10,7 +10,7 @@ Here you can see information about characters, game instructions, and developmen
 
 # 《朱厚照出居庸关·逃》
 
-> 像素跑酷 · 明武宗正德十二年（1517），皇帝微服私逃出居庸关。（v1.3.0 高台实测版）
+> 像素跑酷 · 明武宗正德十二年（1517），皇帝微服私逃出居庸关。（v1.3.0 高台登场）
 > 你扮演史上最爱玩的皇帝朱厚照，用一根手指的跳跃节奏，冲破文官集团的层层阻拦。
 
 **在线试玩**：[GitHub Pages](https://elisabeth15501.github.io/juyong-escape/) ｜ 小红书搜索「朱厚照出居庸关」
@@ -33,7 +33,7 @@ Here you can see information about characters, game instructions, and developmen
 - [[毛纪]] 🚧 —— 吏部天官：革职封印 Boss（开发计划中）
 
 ## 版本
-当前版本 v1.3.0-wip4（2026-09-23）。已发布：v1.0.0 八幕（09-11）→ v1.1.0 教学与手感（09-14）→ v1.2.0 千斤闸（09-18）；v1.3.0 高台 wip 迭代中（台上印引路 + 速度自适应台宽 + 落台吸附）。更新记录见仓库 [RELEASE_NOTES.md](https://github.com/Elisabeth15501/juyong-escape/blob/main/RELEASE_NOTES.md)。
+当前版本 **v1.3.0**（2026-09-24 封版，tag + Release + 小红书 zip 已发）。已发布：v1.0.0 八幕（09-11）→ v1.1.0 教学与手感（09-14）→ v1.2.0 千斤闸（09-18）→ v1.3.0 高台 + 避障第二路线（09-24）。更新记录见仓库 [RELEASE_NOTES.md](https://github.com/Elisabeth15501/juyong-escape/blob/main/RELEASE_NOTES.md)。
 
 ## 考据说明
 本 wiki 角色页引用的史料以《明史》（卷十六武宗本纪、卷一百九十杨廷和/梁储/蒋冕/毛纪合传、张钦传）与《明武宗实录》（卷 152–154，正德十二年至十三年）为主，辅以朝鲜《中宗实录》（李朝实录）等外部视角记载。游戏剧情在史实骨架上做了少量艺术压缩，凡改动处均在页面内注明。
